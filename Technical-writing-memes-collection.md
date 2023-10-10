@@ -20,3 +20,5 @@
 
 <img src="https://github.com/vishnudasTW/Technical_writing_memes/assets/92569350/8a63ab50-61f3-44f1-8b18-2ec6808dff2e" width=50% height=50%>
 
+**Disclaimer**: _All images on this wiki are collected from the internet. We do not claim ownership of any of the images, and they are used for illustrative purposes only._
+
