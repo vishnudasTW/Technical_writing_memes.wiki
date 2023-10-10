@@ -1,0 +1,10 @@
+<img src="https://github.com/vishnudasTW/Technical_writing_memes/assets/92569350/af7352a0-cc2e-455b-9e1c-ca7e7add051d" width=50% height=50%>
+
+<img src="https://github.com/vishnudasTW/Technical_writing_memes/assets/92569350/a30a1ff4-aef8-4bf8-aa31-49b7f9f7325d" width=50% height=50%>
+
+
+
+<img src="https://github.com/vishnudasTW/Technical_writing_memes/assets/92569350/aff49bed-c774-40b3-a68d-eb8a91988b8b" width=50% height=50%>
+
+
+
