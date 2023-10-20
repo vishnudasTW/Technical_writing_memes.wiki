@@ -26,5 +26,16 @@
 
 <img src="https://github.com/vishnudasTW/Technical_writing_memes/assets/92569350/4df839bd-d028-4028-8682-b4cdafb1090a" width=50% height=50%>
 
+
+***
+
+
+<img src="https://github.com/vishnudasTW/Technical_writing_memes/assets/92569350/3054ba29-f400-4d87-8247-69ccf041abd6" width=50% height=50%>
+
+***
+
+
+<img src="https://github.com/vishnudasTW/Technical_writing_memes/assets/92569350/fee778c0-8649-43af-99cf-273daccf8ee1" width=50% height=50%>
+
 **Disclaimer**: _All images on this wiki are collected from the internet. We do not claim ownership of any of the images, and they are used for illustrative purposes only._
 
